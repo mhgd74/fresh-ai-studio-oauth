@@ -1,17 +1,18 @@
 {
-    "client_id":  "https://mhgd74.github.io/fresh-ai-studio-oauth/client.json",
-    "client_name":  "Fresh AI Studio",
-    "client_uri":  "https://github.com/mhgd74/Fresh-AI-Studio",
-    "redirect_uris":  [
-                          "http://127.0.0.1:8790/oauth/elevenlabs/callback",
-                          "http://localhost:8790/oauth/elevenlabs/callback"
-                      ],
-    "grant_types":  [
-                        "authorization_code",
-                        "refresh_token"
-                    ],
-    "response_types":  [
-                           "code"
-                       ],
-    "token_endpoint_auth_method":  "none"
+    "client_id": "https://mhgd74.github.io/fresh-ai-studio-oauth/client.json",
+    "client_name": "Fresh AI Studio",
+    "client_uri": "https://github.com/mhgd74/Fresh-AI-Studio",
+    "redirect_uris": [
+        "http://127.0.0.1:8790/oauth/elevenlabs/callback",
+        "http://localhost:8790/oauth/elevenlabs/callback"
+    ],
+    "grant_types": [
+        "authorization_code",
+        "refresh_token"
+    ],
+    "response_types": [
+        "code"
+    ],
+    "token_endpoint_auth_method": "none",
+    "logo_uri": "https://mhgd74.github.io/fresh-ai-studio-oauth/logo.png"
 }
